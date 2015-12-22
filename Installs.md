@@ -6,3 +6,6 @@
 <p>
 <h2>Atalhos</h2>
 <p>CTRK + SHIFT + P</P>
+<h2>Atalho HTML</h2>
+<p>!<html></p>
+<p>Após digitar o texto acima pressionar TAB</p>
