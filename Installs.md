@@ -4,5 +4,5 @@
 <p>sudo apt-get update</p>
 <p>sudo apt-get install sublime-text</p>
 <p>
-## Atalhos
+<h2>Atalhos</h2>
 <p>CTRK + SHIFT + P</P>
