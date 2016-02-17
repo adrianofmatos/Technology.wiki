@@ -5,6 +5,7 @@
 <p>cd /opt/lampp/etc
 <p>sudo gedit httpd.conf &
 <p>
+<![CDATA[
 <p>Procurar por: # Alias /webpath /full/filesystem/path
 <p>  inserir uma alinha abaixo:
 <p>  Alias /scholar /home/adriano/educapps
@@ -43,5 +44,4 @@
 <p>    #
 <p>    Require all granted
 <p></Directory>
-
- 
+]]>
