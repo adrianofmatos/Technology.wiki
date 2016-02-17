@@ -3,8 +3,7 @@
 
 <h2>Configurando o httpd.conf</h2>
 <p>cd /opt/lampp/etc
-<p>sudo gedit 
-<p>gedit httpd.conf &
+<p>sudo gedit httpd.conf &
 <p>
 <p>Procurar por: # Alias /webpath /full/filesystem/path
 <p>  inserir uma alinha abaixo:
