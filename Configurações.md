@@ -9,10 +9,10 @@
 <p>  inserir uma alinha abaixo:
 <p>  Alias /scholar /home/adriano/educapps
 <p>
-<p>  Procurar por: <Directory "/opt/lampp/htdocs">
+<p>  Procurar por: "<Directory "/opt/lampp/htdocs">"
 <p>  copiar todo o bloco alterando só o caminho.
 <p>  Ficando:
-<p><Directory "/home/adriano/educapps">
+<p>"<Directory "/home/adriano/educapps">"
 <p>    #
 <p>    # Possible values for the Options directive are "None", "All",
 <p>    # or any combination of:
@@ -42,6 +42,6 @@
 <p>    # Controls who can get stuff from this server.
 <p>    #
 <p>    Require all granted
-<p></Directory>
+<p>"</Directory>"
 
  
