@@ -131,6 +131,10 @@ git config user.email "adrianofalcao@gmail.com"
 ###Verificando o LOG
 >git log
 
-###Ver tudo que foi alterado
+###Mostra todos os arquivos alterados
 >git whatchanged
+
+###Mostra tudo que foi alterado
+git whatchanged -p
+
 ##3. Sincronização dos dados com o repositório
