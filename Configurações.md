@@ -81,16 +81,20 @@ Salve o arquivo. A partir de agora, caso estivermos em uma pasta rastreada pelo 
 
 > source ~/.bash_profile
 
-## Controle geral de versões: o comando tag
+### Controle geral de versões: o comando tag
 É o processo de adicionar um marcador, que habitualmente é o número da versão (release).
 
-##visualizar as tags existentes num projeto:
+###visualizar as tags existentes num projeto:
 >git tag
 
-##voltar o repositório para alguma Versão:
+###voltar o repositório para alguma Versão:
 >git checkout v0.1
 
-##Como saber o que mudou nos arquivos?
+###Como saber o que mudou nos arquivos?
 >git diff v0.1 v0.2
 
 Para sair Q
+
+###quem realizou as alterações em um arquivo linha
+>git blame index.html
+
