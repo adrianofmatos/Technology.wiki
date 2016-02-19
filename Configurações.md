@@ -127,3 +127,5 @@ git config user.email "adrianofalcao@gmail.com"
 
 ###adicionar ao HEAD todas as alterações que foram realizadas no Working Directory.
 >git commit -am 'Mensagem de commit'
+
+##3. Sincronização dos dados com o repositório
