@@ -79,4 +79,10 @@ git clone git://github.com/xxxxxxx/repositorio.git
 
 Salve o arquivo. A partir de agora, caso estivermos em uma pasta rastreada pelo Git no prompt de comando, seremos informados. Para ativar as alterações imediatamente, execute o comando source informando o arquivo de perfil que alteramos:
 
-source ~/.bash_profile
+> source ~/.bash_profile
+
+## Controle geral de versões: o comando tag
+É o processo de adicionar um marcador, que habitualmente é o número da versão (release).
+
+##visualizar as tags existentes num projeto
+>git tag
