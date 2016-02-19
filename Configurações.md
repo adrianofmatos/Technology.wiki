@@ -106,3 +106,5 @@ Para sair Q
 ###Verificando os arquivos que estão sendo mantidos pelo git
 >git ls-files
 
+###Verificando o status atual do git
+git status
