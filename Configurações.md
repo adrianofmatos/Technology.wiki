@@ -147,4 +147,4 @@ git whatchanged -p
 
 ###Atualizando o repositítório remoto.
 git push origin master
---> Observe que o origin é o nome do repósitorio criado no comando anterior.
+--> Observe que o origin é o nome do repósitorio criado no comando anterior. master é o nome da blanch.
