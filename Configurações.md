@@ -107,8 +107,10 @@ Para sair Q
 >git ls-files
 
 ###Verificando o status atual do git
-git status
+>git status
 
 ###Começar a monitorar um arquivo
-git add index.html
+>git add index.html
 
+###Grava as alterações no repositórios
+>git commit
