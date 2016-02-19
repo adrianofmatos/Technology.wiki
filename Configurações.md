@@ -140,7 +140,11 @@ git whatchanged -p
 ##3. Sincronização dos dados com o repositório
 
 ##Verificando se existe repositório remoto
->>git remote
+>git remote
 
 ##Setando um repositório remoto
 >git remote add origin https://github.com/adrianofmatos/curso-git.git
+
+###Atualizando o repositítório remoto.
+git push origin master
+--> Observe que o origin é o nome do repósitorio criado no comando anterior.
