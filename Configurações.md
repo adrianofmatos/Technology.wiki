@@ -138,3 +138,9 @@ git config user.email "adrianofalcao@gmail.com"
 git whatchanged -p
 
 ##3. Sincronização dos dados com o repositório
+
+##Verificando se existe repositório remoto
+>>git remote
+
+##Setando um repositório remoto
+>git remote add origin https://github.com/adrianofmatos/curso-git.git
