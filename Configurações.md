@@ -116,7 +116,7 @@ Para sair Q
 git config user.name "Adriano Falcão"
 git config user.email "adrianofalcao@gmail.com"
 
-###Grava as alterações no repositórios
+###Comitando as alterações no repositórios
 >git commit -m "Criando o Projeto"
 
 ###Gravando alterações nos arquivos já comitados
