@@ -148,3 +148,19 @@ git whatchanged -p
 ###Atualizando o repositítório remoto.
 git push origin master
 --> Observe que o origin é o nome do repósitorio criado no comando anterior. master é o nome da blanch.
+
+#Exemplo Fluxo de utilização do GIt
+O exemplo consiste em mandar as alterações:
+1o. Verificar as alterações:
+>git status
+
+2o. Dar um add
+>git add xxx.xx
+
+3o. commitar
+>git commit -m 'mensagem'
+
+4o. mandar para o repositório local para o remoto
+>git push origin master
+
+ 
