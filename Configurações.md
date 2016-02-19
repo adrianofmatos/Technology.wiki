@@ -145,6 +145,23 @@ git whatchanged -p
 ##Setando um repositório remoto
 >git remote add origin https://github.com/adrianofmatos/curso-git.git
 
+A sintaxe completa do comando é:
+git remote add [alias_do_repositorio] [uri_do_repositorio].
+
+Uma convenção adotada é a utilização do nome do repositório remoto como "origin". No entanto, qualquer outro nome pode ser utilizado. Em seguida, devemos saber também a URI do repositório, que é um caminho único que indica o local onde ele ficará armazenado. O próprio Github, segue uma convenção com relação à URI de seus repositórios, sendo a seguinte:
+
+git@github.com:[nome_do_usuario]/[nome_do_repositorio].git.
+
+Com isso, para o nosso projeto, teremos o seguinte caminho:
+
+git@github.com:[seu_nome_do_usuario]/curso-git.git.
+
+Logo, o comando completo que devemos executar no prompt é:
+
+git remote add origin git@github.com:[seu_nome_de_usuario]/curso-git.git.
+
+Ao executarmos o comando, nenhuma saída é mostrada no prompt.
+
 ###Atualizando o repositítório remoto.
 git push origin master
 --> Observe que o origin é o nome do repósitorio criado no comando anterior. master é o nome da blanch.
