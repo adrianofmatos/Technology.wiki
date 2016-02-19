@@ -98,3 +98,11 @@ Para sair Q
 ###quem realizou as alterações em um arquivo linha
 >git blame index.html
 
+##Ciclo básico
+
+###inicializando a pasta
+>git init
+
+###Verificando os arquivos que estão sendo mantidos pelo git
+>git ls-files
+
