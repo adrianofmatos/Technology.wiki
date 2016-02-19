@@ -122,3 +122,5 @@ git config user.email "adrianofalcao@gmail.com"
 ###Gravando alterações nos arquivos já comitados
 >git add index.html
 
+###Git interativo
+>git add -i
