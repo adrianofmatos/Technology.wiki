@@ -71,6 +71,10 @@ Vá para a pasta onde vai ficar o projeto e:
 
 git clone git://github.com/xxxxxxx/repositorio.git
 
+Caso queira, é possível que o nome da pasta em seu computador seja diferente. Basta especificar o nome desejado no fim do comando:
+
+git clone git://github.com/[usuario_do_dono_do_repositorio]/curso-git.git meuprojeto 
+
 > fi
 > GIT_PS1_SHOWDIRTYSTATE=true
 
@@ -166,7 +170,7 @@ Ao executarmos o comando, nenhuma saída é mostrada no prompt.
 git push origin master
 --> Observe que o origin é o nome do repósitorio criado no comando anterior. master é o nome da blanch.
 
-#Exemplo Fluxo de utilização do GIt
+##Exemplo Fluxo de utilização do GIt
 O exemplo consiste em mandar as alterações:
 1o. Verificar as alterações:
 >git status
@@ -180,4 +184,6 @@ O exemplo consiste em mandar as alterações:
 4o. mandar para o repositório local para o remoto
 >git push origin master
 
- 
+##Sincronização com as novas alterações do repositório
+
+git pull origin master
