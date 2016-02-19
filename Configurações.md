@@ -113,4 +113,4 @@ Para sair Q
 >git add index.html
 
 ###Grava as alterações no repositórios
->git commit
+>git commit -m "Criando o Projeto"
