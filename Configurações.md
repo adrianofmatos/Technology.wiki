@@ -108,3 +108,7 @@ Para sair Q
 
 ###Verificando o status atual do git
 git status
+
+###Começar a monitorar um arquivo
+git add index.html
+
