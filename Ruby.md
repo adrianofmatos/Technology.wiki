@@ -6,6 +6,12 @@ Vamos usar:
 
 ## Rbenv
 
+###Descobrindo as versões disponiveis no rbenv
+>rbenv versions
+
+###Descobrindo as versões atual no rbenv
+>rbenv version
+
 ###mudar global
 >rbenv global 2.2.1
 
