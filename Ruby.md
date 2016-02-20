@@ -321,6 +321,75 @@ irb(main):027:0>
 > user.email = "david@gmail.com"
 > puts "My user's new is #{user.name} and his email is #{user.email}"
 
+##herança e classes
+
+> module Destructable
+>   def destroy(anyobject)
+>     puts "Y wil destrou bject"
+>   end
+> end
+
+> class User
+>   include Destructable
+>   attr_accessor :name, :email
+>   def initialize(name, email)
+>     @name = name
+>     @email = email
+>   end
+
+>   def run
+>     puts "Hey I'm running"
+>   end
+
+>   def self.identify_yourself
+>     puts "I am a class of the method"
+>   end
+
+>   def get_name
+>     @name
+>   end
+
+>   def set_name=(name)
+>     @name = name
+>   end
+> end
+
+> class Buyer < User
+>   def run
+>     puts "Hey I'm not nunniung"
+>   end
+
+> end
+
+> class Seller < User
+
+> end
+
+> class Admin < User
+
+> end
+
+> user = User.new("mashow","mashur@gmail.com")
+> user.destroy("myname")
+
+> user = User.new("Adriano", "adrianofalcao@hotmail.com")
+> puts "My userś name is #{user.name} and his email is #{user.email}"
+> user.name = "David"
+> user.email = "david@gmail.com"
+> puts "My user's new is #{user.name} and his email is #{user.email}"
+
+> buyer1 = Buyer.new("Jon ddd", "joao@gmail.com")
+> buyer1.run
+
+> seller1 = Seller.new("Pedro", "joao@gmail.com")
+> seller1.run
+
+> admin1 = Admin.new("Rodrigo Suzart", "rodrigo@gmail.com")
+> admin1.run
+
+> puts Buyer.ancestors
+
+> User.identify_yourself
 ------------------
 
 #Ver depois
