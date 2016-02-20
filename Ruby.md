@@ -14,13 +14,6 @@ Vamos usar:
 
 ###Apendendo mais sobre linux
 >http://cli.learncodethehardway.org/book/
->rbenv local 
-
-
-➜  example  cd ..
-➜  code  mkdir ruby_projects
-➜  code  pwd
-/home/nitrous/code
 
 ###Excluido pasta com arquivos dentro
 >rm -rf ruby_projects
