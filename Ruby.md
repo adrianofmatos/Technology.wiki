@@ -211,6 +211,42 @@ irb(main):027:0>
 `=> {:a=>1, :c=>3, :d=>7, :name=>"manshur"}`
 `irb(main):013:0>`
 
+`irb(main):016:0> numbers = {a: 1, b:2, c:3, d:4, e:5, f:10}`
+`=> {:a=>1, :b=>2, :c=>3, :d=>4, :e=>5, :f=>10}`
+`irb(main):017:0> numbers.each {|k,v| puts v}`
+`1`
+`2`
+`3`
+`4`
+`5`
+`10`
+`=> {:a=>1, :b=>2, :c=>3, :d=>4, :e=>5, :f=>10}`
+`irb(main):018:0>`
+
+`irb(main):018:0> numbers.each {|k,v| puts "The key #{k} and value is #{v}"}`
+`The key a and value is 1`
+`The key b and value is 2`
+`The key c and value is 3`
+`The key d and value is 4`
+`The key e and value is 5`
+`The key f and value is 10`
+`=> {:a=>1, :b=>2, :c=>3, :d=>4, :e=>5, :f=>10}`
+`irb(main):019:0>`
+`irb(main):019:0> numbers.each {|k,v| numbers.delete(k) if v > 3}`
+`=> {:a=>1, :b=>2, :c=>3}`
+`irb(main):020:0> numbers`
+`=> {:a=>1, :b=>2, :c=>3}`
+`irb(main):021:0>`
+`irb(main):025:0> numbers[:e] = 9`
+`=> 9`
+`irb(main):026:0> numbers[:d] = 5`
+`=> 5`
+`irb(main):027:0> numbers.select { |k,v| v.odd?}`
+`=> {:a=>1, :c=>3, :d=>5, :e=>9}`
+`irb(main):028:0> numbers`
+`=> {:a=>1, :b=>2, :c=>3, :d=>5, :e=>9}`
+`irb(main):029:0>`
+
 
 ------------------
 
