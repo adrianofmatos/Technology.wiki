@@ -25,7 +25,7 @@ Vamos usar:
 >rm -rf ruby_projects
 ➜  code
 
-###Exemplo de função
+###Exemplo de métodos
 
 def hello(anything)
   puts anything
