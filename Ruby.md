@@ -172,6 +172,46 @@ puts result
 >for number in y
 >puts "hi"+number.to_s
 >end
+
+irb(main):023:0> p = ["my","name","is","Mashur"]
+=> ["my", "name", "is", "Mashur"]
+irb(main):024:0> p.join
+=> "mynameisMashur"
+irb(main):025:0> p.join('-')
+=> "my-name-is-Mashur"
+irb(main):026:0> p.join(' ')
+=> "my name is Mashur"
+irb(main):027:0>
+
+#Hashes
+`irb(main):001:0> my_details = {'name' => 'mashur', 'favcor' => 'red'}`
+`=> {"name"=>"mashur", "favcor"=>"red"}`
+`irb(main):002:0> my_details`
+`=> {"name"=>"mashur", "favcor"=>"red"}`
+`irb(main):003:0> myhash = {a: 1, b: 2, c:3}`
+`=> {:a=>1, :b=>2, :c=>3}`
+`irb(main):004:0> myhash`
+`=> {:a=>1, :b=>2, :c=>3}`
+`irb(main):005:0> myhash[:c]`
+`=> 3`
+`irb(main):006:0> puts myhash[:c]`
+`3`
+`=> nil`
+`irb(main):007:0> myhash[:d] = 7`
+`=> 7`
+`irb(main):008:0> myhash`
+`=> {:a=>1, :b=>2, :c=>3, :d=>7}`
+`irb(main):009:0> myhash[:name] = "manshur"`
+`=> "manshur"`
+`irb(main):010:0> myhash`
+`=> {:a=>1, :b=>2, :c=>3, :d=>7, :name=>"manshur"}`
+`irb(main):011:0> myhash.delete(:b)`
+`=> 2`
+`irb(main):012:0> myhash`
+`=> {:a=>1, :c=>3, :d=>7, :name=>"manshur"}`
+`irb(main):013:0>`
+
+
 ------------------
 
 #Ver depois
