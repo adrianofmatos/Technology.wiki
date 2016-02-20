@@ -4,17 +4,16 @@ Vamos usar:
 * Github
 * Stripe
 
-### Rbenv
+## Rbenv
 
-  ~  rbenv versions
-  system
-* 2.1.5 (set by /usr/local/opt/rbenv/version)
-  2.2.1
-➜  ~
 ###mudar global
 >rbenv global 2.2.1
 
-###mudar local
+###startar o servidor
+>rails s -b 0.0.0.0
+
+###Apendendo mais sobre linux
+>http://cli.learncodethehardway.org/book/
 >rbenv local 
 
 
