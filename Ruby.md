@@ -45,3 +45,13 @@ hello "My name is Adriano"
 
 <p>irb(main):007:0> "My name is #{first_name}"
 <p>=> "My name is Mashir"
+
+>irb(main):010:0> first_name.length
+>=> 6
+
+###escape
+>/ /
+
+###diferençs entre empty e nil
+>"".empty?
+>"".nil?
