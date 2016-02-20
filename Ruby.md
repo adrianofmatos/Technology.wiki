@@ -423,3 +423,7 @@ irb(main):027:0>
 > rubygems.org
 > Bootstrap gem code repository:
 > github.com/twbs/bootstrap-sass
+
+##Criando uma aplicação em rails
+
+> rails new teste_app
