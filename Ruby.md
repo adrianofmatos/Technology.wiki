@@ -168,6 +168,10 @@ puts result
 >y = (0..99).to_a.shuffle!
 >y
 >y.each {|i| puts i}
+>
+>for number in y
+>puts "hi"+number.to_s
+>end
 ------------------
 
 #Ver depois
