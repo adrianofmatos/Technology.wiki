@@ -190,9 +190,12 @@ git pull origin master
 
 ##4. Organização do trabalho com branches 
 
-###verifica se existe alguma branch
+###verifica qual a branch atual
 >git branch
 
 ###Criando uma branch
 >git branch design
->git branch designer
+
+###mudando de branch
+git checkout design
+
