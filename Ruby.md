@@ -34,6 +34,48 @@ end
 
 hello "My name is Adriano"
 
+###Exemplo de método
+def multiply (first_number, decond_number)
+  first_number.to_f * decond_number.to_f
+end
+
+def divide (first_number, decond_number)
+  first_number.to_f / decond_number.to_f
+end
+
+def subtract (first_number, decond_number)
+  first_number.to_f - decond_number.to_f
+end
+
+def mod (first_number, decond_number)
+  first_number.to_f % decond_number.to_f
+end
+
+puts "What do you wnt to do? ') Multiply 2) divide 3) subtract 4) find remanider"
+prompt = gets.chomp
+
+puts "Enter in your first number"
+first_number = gets.chomp
+
+puts "Enter in your second number"
+second_number = gets.chomp
+
+if prompt == '1'
+  puts "you have chosen to multiply #{first_number} with #{second_number}"
+  result = multiply(first_number,second_number)
+elsif prompt == '2'
+  puts "you have chosen to divide #{first_number} with #{second_number}"
+  result = divide(first_number,second_number)
+elsif prompt == '3'
+  puts "you have chosen to subtract #{first_number} with #{second_number}"
+  result = subtract(first_number,second_number)
+elsif prompt == '4'
+  puts "you have chosen find the remainder #{first_number} with #{second_number}"
+  result = mod(first_number,second_number)
+end
+
+puts result
+
 ##irb
 
 ###interpolação
