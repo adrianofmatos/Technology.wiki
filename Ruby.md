@@ -150,8 +150,8 @@ puts result
 >a
 >a.reverse! ##grava a ordem
 >a
-a.shuffle #embaralha
-a.shuffle! #embaralha e mantem
+>a.shuffle #embaralha
+>a.shuffle! #embaralha e mantem
 
 >(0..25).to_a #cria um vetor com 26 elementos
 >(0..99).to_a.shuffle!
@@ -164,7 +164,10 @@ a.shuffle! #embaralha e mantem
 >z.pop #remove do final
 >z.uniq #retira as duplicidades
 >z.uniq! #retira as duplicidades e mantêm
-
+>
+>y = (0..99).to_a.shuffle!
+>y
+>y.each {|i| puts i}
 ------------------
 
 #Ver depois
