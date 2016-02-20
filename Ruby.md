@@ -55,3 +55,18 @@ hello "My name is Adriano"
 ###diferençs entre empty e nil
 >"".empty?
 >"".nil?
+
+###Exemplos
+
+puts "Entre com seu primeiro nome!"
+first_name = gets.chomp
+
+puts "Entre com o seu segundo nome"
+last_name = gets.chomp
+puts "Welcome to the analyzr program #{first_name} #{last_name}"
+puts "Yours first name has #{first_name.length} chacaracter in it"
+puts "Your last name has #{last_name.length} character in it"
+full_name = first_name + " " + last_name
+puts "Your name in reverse reads #{full_name.reverse}"
+
+ruby playground.rb
