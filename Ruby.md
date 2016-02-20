@@ -1,5 +1,5 @@
 Vamos usar:
-* Nitrous
+* Nitrous or cloud9
 * Heroku
 * Github
 * Stripe
