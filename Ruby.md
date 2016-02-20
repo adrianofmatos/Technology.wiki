@@ -251,6 +251,7 @@ irb(main):027:0>
 >https://github.com/bbatsov/ruby-style-guide
 
 ###Exemple
+> ruby homework_project.rb
 > dial_book = {
 >   'Rio de Janeiro' => '21',
 >   'São Paulo' => '11',
@@ -289,6 +290,7 @@ irb(main):027:0>
 >     puts "you entered a invalida city name"
 >   end
 > end
+
 ------------------
 
 #Ver depois
