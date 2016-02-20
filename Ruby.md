@@ -24,3 +24,13 @@ Vamos usar:
 ###Excluido pasta com arquivos dentro
 >rm -rf ruby_projects
 ➜  code
+
+###Exemplo de função
+
+def hello(anything)
+  puts anything
+  puts "hello world!"
+end
+
+hello "My name is Adriano"
+
