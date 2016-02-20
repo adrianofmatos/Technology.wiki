@@ -77,7 +77,8 @@ hello "My name is Adriano"
 >a = "Adriano"
 >a * 2
 
-
+###loop de execução bloco de código
+20.times { puts 10}
 
 
 ###diferençs entre empty e nil
