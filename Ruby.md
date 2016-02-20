@@ -390,8 +390,17 @@ irb(main):027:0>
 > puts Buyer.ancestors
 
 > User.identify_yourself
+
 ------------------
 
-#Ver depois
->5 && 6
->5 || 6
+# Ver depois
+> 5 && 6
+> 5 || 6
+
+# Rails
+
+> devise
+> bootstrap
+> gem 'bootstrap-sass','~> 3.3.5'
+> gem 'sass-rails', '>= 3.2'
+> https://github.com/twbs/bootstrap-sass
