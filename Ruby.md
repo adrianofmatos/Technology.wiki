@@ -58,6 +58,28 @@ hello "My name is Adriano"
 
 22.even?
 
+###Casas decimasis
+
+22.to_f
+
+###Randômico
+>rand
+>ou
+>rand(10)
+
+###conversão para inteiro
+>"12".to_i
+
+###conversão para string
+>12.to_s
+
+###copia n vezes a string
+>a = "Adriano"
+>a * 2
+
+
+
+
 ###diferençs entre empty e nil
 >"".empty?
 >"".nil?
