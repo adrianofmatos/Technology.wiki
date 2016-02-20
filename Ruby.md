@@ -142,6 +142,29 @@ puts result
 
 `ruby playground.rb`
 
+###Vetor
+#no irb
+>a=[1,2,3,"bob",[0,1,2]]
+>a.include?("bob")
+>a.reverse
+>a
+>a.reverse! ##grava a ordem
+>a
+a.shuffle #embaralha
+a.shuffle! #embaralha e mantem
+
+>(0..25).to_a #cria um vetor com 26 elementos
+>(0..99).to_a.shuffle!
+>z= (0..10).to_a
+>z
+>z << 25
+>z puch(45)
+>z.unshift("Bom") # acrescenta no inicio do vetoe
+>z[0]
+>z.pop #remove do final
+>z.uniq #retira as duplicidades
+>z.uniq! #retira as duplicidades e mantêm
+
 ------------------
 
 #Ver depois
