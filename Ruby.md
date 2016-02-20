@@ -291,6 +291,36 @@ irb(main):027:0>
 >   end
 > end
 
+## Introduction Objects
+###Exemplo 1
+
+> class User
+
+>   attr_accessor :name, :email
+>   def initialize(name, email)
+>     @name = name
+>     @email = email
+>   end
+
+>   def run
+>     puts "Hey I'm running"
+>   end
+
+>   def get_name
+>     @name
+>   end
+
+>   def set_name=(name)
+>     @name = name
+>   end
+> end
+
+> user = User.new("Adriano", "adrianofalcao@hotmail.com")
+> puts "My userś name is #{user.name} and his email is #{user.email}"
+> user.name = "David"
+> user.email = "david@gmail.com"
+> puts "My user's new is #{user.name} and his email is #{user.email}"
+
 ------------------
 
 #Ver depois
