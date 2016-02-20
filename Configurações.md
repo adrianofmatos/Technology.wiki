@@ -187,3 +187,12 @@ O exemplo consiste em mandar as alterações:
 ##Sincronização com as novas alterações do repositório
 
 git pull origin master
+
+##4. Organização do trabalho com branches 
+
+###verifica se existe alguma branch
+>git branch
+
+###Criando uma branch
+>git branch design
+>git branch designer
