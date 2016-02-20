@@ -52,6 +52,12 @@ hello "My name is Adriano"
 ###escape
 >/ /
 
+###impar e par
+
+22.odd?
+
+22.even?
+
 ###diferençs entre empty e nil
 >"".empty?
 >"".nil?
@@ -70,3 +76,4 @@ hello "My name is Adriano"
 `puts "Your name in reverse reads #{full_name.reverse}"`
 
 `ruby playground.rb`
+
