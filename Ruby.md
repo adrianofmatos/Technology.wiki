@@ -100,3 +100,8 @@ hello "My name is Adriano"
 
 `ruby playground.rb`
 
+------------------
+
+#Ver depois
+>5 && 6
+>5 || 6
