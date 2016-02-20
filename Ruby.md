@@ -34,3 +34,14 @@ end
 
 hello "My name is Adriano"
 
+##irb
+
+###interpolação
+
+<p>só funciona em aspas dupla
+
+irb(main):001:0> first_name = "Mashir"
+=> "Mashir"
+
+irb(main):007:0> "My name is #{first_name}"
+=> "My name is Mashir"
