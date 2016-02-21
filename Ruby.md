@@ -601,3 +601,8 @@ irb(main):027:0>
 > <p>Table name --> Plural, lower case of model name : articles
 > <p>Model name filename --> All lowercase but singular: article.rb
 > <p>Controller name --> plural of model so: articles_controller.rb 
+
+> <p>rails generate migration create_articles
+> <p>vai em migration e cria um campo
+> <p>rake db:migrate
+> <p>rails generate migration add_description_to_articles
