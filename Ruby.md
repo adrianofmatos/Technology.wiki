@@ -532,3 +532,8 @@ irb(main):027:0>
 > <p>rm -rf config
 > <p>rails server -b 0.0.0.0
 > <p>git checkout -f
+
+
+###Aula 51: Root Rute, Git and version control
+
+> <p> cat ~/.ssh/id_rsa.pub
