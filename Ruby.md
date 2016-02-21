@@ -552,34 +552,34 @@ irb(main):027:0>
 
 <p> `Prepartion for heroku deploy:`
 <p> `- Remove sqlite3 gem from top of application to within group :development, :test do block`
-`- Create a group production ->`
-`group :production do`
-`gem 'pg'`
-`gem 'rails_12factor'`
-`end`
-`- Save Gemfile`
-`- Run bundle install --without production to update Gemfile.lock file`
-`- Commit your changes to git repo ->`
-`git add -A`
-`git commit -m "Make app production ready"`
-`Command to install heroku toolbelt to your nitrous environment:`
-`wget -qO- https://toolbelt.heroku.com/install-ubuntu.sh | sh`
-`Check heroku:`
-`heroku -v`
-`heroku version`
-`heroku # for list of common heroku commands`
-`From your app directory:`
-`To login to your heroku account from your nitrous env ->`
-`heroku login`
-`To add your SSH key to your heroku account so you don't have to use username and password everytime ->`
-`heroku keys:add`
-`To create a new production version of your app hosted in heroku ->`
-`heroku create`
-`To push your application code to heroku (deploy your app) ->`
-`git push heroku master`
-`Ensure you have committed all your local changes to your git repo prior to pushing to heroku by checking git status`
-`To change the name of your application ->`
-`heroku rename newnameofyourapp`
-`replace newnameofyourapp above with the name you'd like to give your app`
-`Your app will then be accessible from the following browser URL ->`
-`newnameofyourapp.herokuapp.com`
+<p>`- Create a group production ->`
+<p>`group :production do`
+<p>`gem 'pg'`
+<p>`gem 'rails_12factor'`
+<p>`end`
+<p>`- Save Gemfile`
+<p>`- Run bundle install --without production to update Gemfile.lock file`
+<p>`- Commit your changes to git repo ->`
+<p>`git add -A`
+<p>`git commit -m "Make app production ready"`
+<p>`Command to install heroku toolbelt to your nitrous environment:`
+<p>`wget -qO- https://toolbelt.heroku.com/install-ubuntu.sh | sh`
+<p>`Check heroku:`
+<p>`heroku -v`
+<p>`heroku version`
+<p>`heroku # for list of common heroku commands`
+<p>`From your app directory:`
+<p>`To login to your heroku account from your nitrous env ->`
+<p>`heroku login`
+<p>`To add your SSH key to your heroku account so you don't have to use username and password everytime ->`
+<p>`heroku keys:add`
+<p>`To create a new production version of your app hosted in heroku ->`
+<p>`heroku create`
+<p>`To push your application code to heroku (deploy your app) ->`
+<p>`git push heroku master`
+<p>`Ensure you have committed all your local changes to your git repo prior to pushing to heroku by checking git <p>status`
+<p>`To change the name of your application ->`
+<p>`heroku rename newnameofyourapp`
+<p>`replace newnameofyourapp above with the name you'd like to give your app`
+<p>`Your app will then be accessible from the following browser URL ->`
+<p>`newnameofyourapp.herokuapp.com`
