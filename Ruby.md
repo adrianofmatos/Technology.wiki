@@ -514,16 +514,16 @@ irb(main):027:0>
 
 ##Git
 
-> ➜  alpha-blog  git --version
-> git version 1.9.1
-> ➜  alpha-blog  git config --global user.name
-> ➜  alpha-blog  git config --global user.name "Adriano Falcão"
-> ➜  alpha-blog  git config --global user.email "adrianofalcao@gmail.com"
-> ➜  alpha-blog
+> <p>➜  alpha-blog  git --version
+> <p>git version 1.9.1
+> <p>➜  alpha-blog  git config --global user.name
+> <p>➜  alpha-blog  git config --global user.name "Adriano Falcão"
+> <p>➜  alpha-blog  git config --global user.email "adrianofalcao@gmail.com"
+> <p>➜  alpha-blog
 
-> git config
-> git config --l
->
-> git init
-> git add -A
-> git commit -m "Create Rails Application and setup home and about pages"
+> <p>git config
+> <p>git config --l
+> <p>
+> <p>git init
+> <p>git add -A
+> <p>git commit -m "Create Rails Application and setup home and about pages"
