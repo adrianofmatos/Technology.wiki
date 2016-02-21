@@ -436,6 +436,8 @@ irb(main):027:0>
 
 > rails server -b 0.0.0.0
 
+##Seção: 3 - Introduction to Ruby on Rails
+
 ###Exercício aula 48
 
 > Step 1: Ensure you are in the code/rails_projects directory and not in an existing rails application directory like code/rails_projects/test_app
@@ -512,7 +514,7 @@ irb(main):027:0>
 
 > Step 17: Click the links in the refreshed browser pages to ensure they work
 
-##Git
+###Aula 49: Root Rute, Git and version control
 
 > <p>➜  alpha-blog  git --version
 > <p>git version 1.9.1
