@@ -592,3 +592,5 @@ irb(main):027:0>
 >rake routes
 >rails server -b 0.0.0.0
 >rake routes | grep articles
+
+##Seção: 4 - CRUD Operations in Ruby on Rails
