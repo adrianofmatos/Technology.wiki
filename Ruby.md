@@ -427,3 +427,5 @@ irb(main):027:0>
 ##Criando uma aplicação em rails
 
 > rails new teste_app
+
+> rails server -b 0.0.0.0
