@@ -427,5 +427,7 @@ irb(main):027:0>
 ##Criando uma aplicação em rails
 
 > rails new teste_app
+> Verificando se existe rotas
+> rake routes
 
 > rails server -b 0.0.0.0
