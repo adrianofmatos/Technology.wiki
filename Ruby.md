@@ -537,3 +537,13 @@ irb(main):027:0>
 ###Aula 51: Root Rute, Git and version control
 
 > <p> cat ~/.ssh/id_rsa.pub
+> <p> When creating github repo for application ensure you click the SSH button then push existing repo:
+> <p> Selecionar SSH no github e depois seguir o passo a passo que ele coloca:
+> <p> git remote add origin git@github.com:adrianofmatos/alpha-blog.git
+> <p> git push -u origin master # Remember you only need to use this command the first time
+> <p> To view remotes setup in your environment (from your app directory):
+> <p> git remote -v
+> <p> For future pushes to repository:
+> <p> git push
+> <p> To deploy app to production, we'll use heroku in this course, link to heroku:
+> <p> www.heroku.com
