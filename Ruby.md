@@ -587,10 +587,17 @@ irb(main):027:0>
 
 ###Aula 55: scaffold
 >
->rails generate scaffold Article title:string description:text
->rake db:migrate
->rake routes
->rails server -b 0.0.0.0
->rake routes | grep articles
+> <p>rails generate scaffold Article title:string description:text
+> <p>rake db:migrate
+> <p>rake routes
+> <p>rails server -b 0.0.0.0
+> <p>rake routes | grep articles
 
 ##Seção: 4 - CRUD Operations in Ruby on Rails
+
+###Aula 58
+
+> <p>Model name --> Singular, First letter Uppercase : Article
+> <p>Table name --> Plural, lower case of model name : articles
+> <p>Model name filename --> All lowercase but singular: article.rb
+> <p>Controller name --> plural of model so: articles_controller.rb 
