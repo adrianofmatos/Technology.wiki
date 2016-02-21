@@ -558,7 +558,8 @@ irb(main):027:0>
 <p>`gem 'rails_12factor'`
 <p>`end`
 <p>`- Save Gemfile`
-<p>`- Run bundle install --without production to update Gemfile.lock file`
+<p> # to update Gemfile.lock file -->
+<p>`- Run bundle install --without production`
 <p>`- Commit your changes to git repo ->`
 <p>`git add -A`
 <p>`git commit -m "Make app production ready"`
