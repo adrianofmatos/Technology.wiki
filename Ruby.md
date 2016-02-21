@@ -429,5 +429,10 @@ irb(main):027:0>
 > rails new teste_app
 > Verificando se existe rotas
 > rake routes
+>
+> dentro do arquivo config/routes.rb
+> get 'welcome/home', to: 'welcome#home'
+>
+
 
 > rails server -b 0.0.0.0
