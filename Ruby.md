@@ -550,8 +550,8 @@ irb(main):027:0>
 
 ###Aula 53: Product Deploy!
 
-`Prepartion for heroku deploy:`
-`- Remove sqlite3 gem from top of application to within group :development, :test do block`
+> `Prepartion for heroku deploy:`
+> `- Remove sqlite3 gem from top of application to within group :development, :test do block`
 `- Create a group production ->`
 `group :production do`
 `gem 'pg'`
