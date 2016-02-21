@@ -15,22 +15,6 @@ Vamos usar:
 ###mudar global
 >rbenv global 2.2.1
 
-##Git
-
-> ➜  alpha-blog  git --version
-> git version 1.9.1
-> ➜  alpha-blog  git config --global user.name
-> ➜  alpha-blog  git config --global user.name "Adriano Falcão"
-> ➜  alpha-blog  git config --global user.email "adrianofalcao@gmail.com"
-> ➜  alpha-blog
-
-> git config
-> git config --l
->
-> git init
-> git add -A
-> git commit -m "Create Rails Application and setup home and about pages"
-
 ###startar o servidor
 >rails s -b 0.0.0.0
 
@@ -528,3 +512,18 @@ irb(main):027:0>
 
 > Step 17: Click the links in the refreshed browser pages to ensure they work
 
+##Git
+
+> ➜  alpha-blog  git --version
+> git version 1.9.1
+> ➜  alpha-blog  git config --global user.name
+> ➜  alpha-blog  git config --global user.name "Adriano Falcão"
+> ➜  alpha-blog  git config --global user.email "adrianofalcao@gmail.com"
+> ➜  alpha-blog
+
+> git config
+> git config --l
+>
+> git init
+> git add -A
+> git commit -m "Create Rails Application and setup home and about pages"
