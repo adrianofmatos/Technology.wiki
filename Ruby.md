@@ -590,3 +590,5 @@ irb(main):027:0>
 >rails generate scaffold Article title:string description:text
 >rake db:migrate
 >rake routes
+>rails server -b 0.0.0.0
+>rake routes | grep articles
