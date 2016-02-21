@@ -584,3 +584,9 @@ irb(main):027:0>
 <p>`replace newnameofyourapp above with the name you'd like to give your app`
 <p>`Your app will then be accessible from the following browser URL ->`
 <p>`newnameofyourapp.herokuapp.com`
+
+###Aula 55: scaffold
+>
+>rails generate scaffold Article title:string description:text
+>rake db:migrate
+>rake routes
