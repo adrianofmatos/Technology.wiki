@@ -527,3 +527,6 @@ irb(main):027:0>
 > <p>git init
 > <p>git add -A
 > <p>git commit -m "Create Rails Application and setup home and about pages"
+> <p>rm -rf config
+> <p>rails server -b 0.0.0.0
+> <p>git checkout -f
