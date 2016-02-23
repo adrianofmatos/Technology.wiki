@@ -35,3 +35,5 @@
 
 * Será criada mais uma série de diretórios, sendo um deles o diretório "produtos" dentro de "views". Como a página "index" será controlada pelo "produtos", a movemos para esta pasta.
 
+[Rotas e Controller](https://s3.amazonaws.com/caelum-online-public/Ruby+on+rails+4/ror4_3_1.png)
+
