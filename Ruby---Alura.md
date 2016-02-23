@@ -25,6 +25,13 @@
 
 #Capítulo 3 - Rotas e Controller
 
-* Criar a linha rota em: config/routes.rb
+* Criar o arquivo index.html e acrencentar essa informação no arquivo de rota em: config/routes.rb
 
 > <p>get "[o nome que queremos para a URL]" => "[nome do Controller]#[nome da página]"
+
+* Porém, ainda não é o suficiente para a URL funcionar. O navegador acusará que não existe ProdutosController. Não basta mapear a rota, devemos dizer para o Rails que "produtos" é um Controller. Voltando ao terminal devemos gerá-lo fazendo:
+
+> <p>rails generate controller produtos
+
+* Será criada mais uma série de diretórios, sendo um deles o diretório "produtos" dentro de "views". Como a página "index" será controlada pelo "produtos", a movemos para esta pasta.
+
