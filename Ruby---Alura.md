@@ -14,7 +14,12 @@
 > <p># Turbolinks makes following links in your web application faster. Read more: https://github.com/rails/turbolinks
 > <p>gem 'turbolinks'
 > <p># Build JSON APIs with ease. Read more: https://github.com/rails/jbuilder
-<p>
-> <p>reinstala
+
+<p>--reinstala
+
+> <p>
 > <p>bundle install
+> <p>
+
+<p>--depois chama o: rails s e chama no navegador: localhost:3000
 
