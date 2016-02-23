@@ -36,3 +36,13 @@
 * Será criada mais uma série de diretórios, sendo um deles o diretório "produtos" dentro de "views". Como a página "index" será controlada pelo "produtos", a movemos para esta pasta.
 ![Rotas e controller](https://s3.amazonaws.com/caelum-online-public/Ruby+on+rails+4/ror4_3_1.png)
 
+#Capítulo 4 - Migrations
+
+##rake - Infraestrutura do banco
+
+* Criar o banco 1 - Coisa
+
+> <p>rake db:create
+
+
+
