@@ -25,7 +25,7 @@
 
 #Capítulo 3 - Rotas e Controller
 
-* Criar o arquivo index.html e acrencentar essa informação no arquivo de rota em: config/routes.rb
+* Criar o arquivo app/views/index.html e acrencentar essa informação no arquivo de rota em: config/routes.rb
 
 > <p>get "[o nome que queremos para a URL]" => "[nome do Controller]#[nome da página]"
 
