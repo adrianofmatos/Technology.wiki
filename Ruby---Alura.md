@@ -44,7 +44,16 @@
 
 > <p>rake db:create
 
-* Criar a tabela
+* Criar a tabela (como estamos tratando do modelo deverá ser informado no singular e em minusculo)
 
 > <p>rails generate model produto nome descricao:text quantidade:integer preco:decimal
 
+* Depois só chamar o migrate para refletir no banco
+
+> <p>rake db:migrate
+
+* Logar no banco para verificar
+
+> <p>rails dbconsole
+> <p>.tables #verifica todos os nomes das tabelas na base
+> <p>.schema produtos #ver o schema dos produtos
