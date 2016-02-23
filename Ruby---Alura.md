@@ -57,3 +57,7 @@
 > <p>rails dbconsole
 > <p>.tables #verifica todos os nomes das tabelas na base
 > <p>.schema produtos #ver o schema dos produtos
+
+* Console. Abre com as classes do projetos carregadas (melhor);
+
+> <p>rails console
