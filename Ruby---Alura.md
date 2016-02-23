@@ -61,3 +61,4 @@
 * Console. Abre com as classes do projetos carregadas (melhor);
 
 > <p>rails console
+Parei em 12:59 
