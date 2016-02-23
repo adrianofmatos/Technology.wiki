@@ -44,5 +44,7 @@
 
 > <p>rake db:create
 
+* Criar a tabela
 
+> <p>rails generate model produto nome descricao:text quantidade:integer preco:decimal
 
