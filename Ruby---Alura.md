@@ -23,3 +23,8 @@
 
 <p>--depois chama o: rails s e chama no navegador: localhost:3000
 
+#Capítulo 3 - Rotas e Controller
+
+* Criar a linha rota em: config/routes.rb
+
+> <p>get "[o nome que queremos para a URL]" => "[nome do Controller]#[nome da página]"
