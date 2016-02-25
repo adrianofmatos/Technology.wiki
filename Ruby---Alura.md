@@ -64,3 +64,11 @@
 
 > <p>rails console
 Parei em 12:59 
+
+##Criado um modelo
+
+* Criando um modelo de produto: --> No sińgular, pois representa um ínico produto.
+
+> <p>rails generate model produto
+
+
