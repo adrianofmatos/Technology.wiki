@@ -92,3 +92,7 @@ Parei em 12:59
 > <p> bigbang
 > <p> bigbang.save
 > <p> gastronomia = Produto.create nome: 'Camiseta de Gastronomia', descricao: 'Camiseta super bacana gourmet', quantidade: 8, preco: 37.66
+> <p> todos = Produto.all
+> <p> todos.size
+> <p> todos[0].nome
+> <p> todos[1].nome
