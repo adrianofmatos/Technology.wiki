@@ -90,3 +90,5 @@ Parei em 12:59
 > <p> bigbang.preco = 70
 > <p> p bigbang
 > <p> bigbang
+> <p> bigbang.save
+> <p> gastronomia = Produto.create nome: 'Camiseta de Gastronomia', descricao: 'Camiseta super bacana gourmet', quantidade: 8, preco: 37.66
