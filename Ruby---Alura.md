@@ -70,3 +70,12 @@ Parei em 12:59
 * Criando um modelo de produto: --> No sińgular, pois representa um ínico produto.
 
 > <p> rails generate model produto nome descricao:text quantidade:integer preco:decimal
+
+* Após rodar o migrate.
+
+> <p> rake db:migrate
+
+* Verificando se aplicou no ambiente com o: rails dbconsole
+
+> <p> .tables
+> <p> .schema produtos
