@@ -96,3 +96,7 @@ Parei em 12:59
 > <p> todos.size
 > <p> todos[0].nome
 > <p> todos[1].nome
+
+#5. Controller Order Limit
+
+todos = Produto.order :nome 
