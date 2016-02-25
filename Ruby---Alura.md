@@ -88,4 +88,5 @@ Parei em 12:59
 > <p> bigbang.descricao = "Camiseta super bacana do BBT"
 > <p> bigbang.quantidade = 10
 > <p> bigbang.preco = 70
-
+> <p> p bigbang
+> <p> bigbang
