@@ -79,3 +79,13 @@ Parei em 12:59
 
 > <p> .tables
 > <p> .schema produtos
+
+* Utilizando o "rails console", a diferença entre ele e o dbconsole é que ele sobe as classes da aplicação;
+* Vamos inserir utilizando a classe "Produto", observar que a primeira letra em maíusco e no singular. Essa classe foi criada quando geramos o model
+
+> <p> bigbang = Produto.new
+> <p> bigbang.nome = "Camiseta do Big Bang Teory"
+> <p> bigbang.descricao = "Camiseta super bacana do BBT"
+> <p> bigbang.quantidade = 10
+> <p> bigbang.preco = 70
+
