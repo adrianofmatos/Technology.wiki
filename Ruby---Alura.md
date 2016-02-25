@@ -31,6 +31,8 @@
 
 * Porém, ainda não é o suficiente para a URL funcionar. O navegador acusará que não existe ProdutosController. Não basta mapear a rota, devemos dizer para o Rails que "produtos" é um Controller. Voltando ao terminal devemos gerá-lo fazendo:
 
+* Antes de gerar o controle pode ver as rots disoníveis com o comando: rake routes
+
 > <p>rails generate controller produtos
 
 * Será criada mais uma série de diretórios, sendo um deles o diretório "produtos" dentro de "views". Como a página "index" será controlada pelo "produtos", a movemos para esta pasta.
