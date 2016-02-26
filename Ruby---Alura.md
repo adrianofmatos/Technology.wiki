@@ -99,4 +99,6 @@ Parei em 12:59
 
 #5. Controller Order Limit
 
-todos = Produto.order :nome 
+> <p> @todos = Produto.order :nome 
+
+* O "@" serve para dizer que a variável é de instância e estará disponível para visualização em todo o site. No index ela deve ter o mesmo nome que no controller (mudamos para melhor especificar):
