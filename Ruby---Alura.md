@@ -102,3 +102,13 @@ Parei em 12:59
 > <p> @todos = Produto.order :nome 
 
 * O "@" serve para dizer que a variável é de instância e estará disponível para visualização em todo o site. No index ela deve ter o mesmo nome que no controller (mudamos para melhor especificar):
+
+#7. Bootstrap e root url
+
+* Instalar as gem's em gfile
+
+> <p> gem 'twitter-bootstrap-rails'
+> <p> buldle install
+> <p> rails generate bootstrap:install static
+> <p> rails s
+
