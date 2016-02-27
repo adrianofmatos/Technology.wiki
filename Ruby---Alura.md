@@ -114,4 +114,14 @@ Parei em 12:59
 
 #8. Layouts
 
-http://api.rubyonrails.org/
+* http://api.rubyonrails.org/
+* http://getbootstrap.com/css/
+
+##Permissões
+* Do jeito que está, corremos o risco de alguma pessoa mal intencionada mudar o código do formulário e passar parâmetros que não deveriam existir. O problema está no permit! dentro do controller, que libera a inserção de quaisquer atributos. O que vamos fazer é uma whitelist:
+
+> <p> def create
+> <p>     valores = params.require(:produto).permit :nome, :preco, :descricao, :quantidade
+> <p>     produto = Produto.create valores
+> <p> end
+Agora só serão aceitos os parâmetros passados.
