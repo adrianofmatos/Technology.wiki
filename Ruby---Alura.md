@@ -124,4 +124,5 @@ Parei em 12:59
 > <p>     valores = params.require(:produto).permit :nome, :preco, :descricao, :quantidade
 > <p>     produto = Produto.create valores
 > <p> end
-Agora só serão aceitos os parâmetros passados.
+
+<p>Agora só serão aceitos os parâmetros passados.
