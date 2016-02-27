@@ -112,3 +112,6 @@ Parei em 12:59
 > <p> rails generate bootstrap:install static
 > <p> rails s
 
+#8. Layouts
+
+http://api.rubyonrails.org/
