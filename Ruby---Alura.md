@@ -1,3 +1,6 @@
+#1 Teste
+curl -H "Accept: application/json" -u qa-adapter-oxenhubqa:@Cc0@YI3@@ https://adapter.waldev.com.br/ws/seller/307696/catalog/offers
+<p>
 #2. New Bundle Install
 * Criando uma aplicação
 
