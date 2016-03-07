@@ -134,3 +134,15 @@ Parei em 12:59
 > <p> end
 
 <p>Agora só serão aceitos os parâmetros passados.
+
+#13. Permit e Relacionamento
+
+###Scaffold
+
+> <p> rails g scaffold Departamento nome
+> <p> rake db:migrate
+
+* O departamento deve ter uma id que fará essa relação com o produto, ou seja, na tabela de produtos, o departamento deverá aparecer referenciado. Vamos gerar uma nova migração. Existe uma convenção para gerar o SQL da tabela já configurado:
+
+> <p> rails generate migration add_departamento_id_to_produto departamento_id:integer
+> <p> rake db:migrate
