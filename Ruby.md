@@ -29,7 +29,7 @@
 
 ##Script Geração de Teplate
 
-> rails generate scaffold room title locstion description:text<p>
+> rails generate scaffold room title location description:text<p>
 > rake db:create<p>
 > rake db:migrate<p>
 
