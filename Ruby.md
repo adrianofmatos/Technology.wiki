@@ -21,7 +21,7 @@
 
 >RAILS_ENV=production rake db:create
 
-* Como saber em qual ambiente está sendo executado o rails:
+* Como saber em qual ambiente está sendo executado o rails (Console):
 
 > Rails.env<p>
 > Rails.env.production?<p>
