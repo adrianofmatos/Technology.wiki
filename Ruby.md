@@ -1,3 +1,15 @@
+# Sites recomendados:
+
+> http://guides.rubyonrails.org/active_support_core_extensions.html
+> http://api.rubyonrails.org/
+> http://guides.rubyonrails.org/
+> https://rubygems.org/gems/rails/versions/4.2.5.1?locale=pt-BR
+
+# Gerar alicerce da aplicação:
+
+>  rails new colchonet.
+
+
 Vamos usar:
 * Nitrous or cloud9 or Koding
 * Heroku
