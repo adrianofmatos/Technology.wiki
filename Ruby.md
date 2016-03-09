@@ -7,7 +7,13 @@
 
 # Gerar alicerce da aplicação:
 
->  rails new colchonet.
+>  rails new colchonet
+
+##Ambientes existentes no rails:
+
+* development
+* test
+* production
 
 
 Vamos usar:
