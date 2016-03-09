@@ -15,6 +15,19 @@
 * test
 * production
 
+##Variável de ambiente RAILS_ENV
+
+* Determinar em qual ambiente o Rails irá executar:
+
+>RAILS_ENV=production rake db:create
+
+* Como saber em qual ambiente está sendo executado o rails:
+
+> Rails.env<p>
+> Rails.env.production?<p>
+> Rails.env.development?<p>
+
+
 ------------------------------------
 
 Vamos usar:
