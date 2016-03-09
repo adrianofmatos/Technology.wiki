@@ -40,7 +40,7 @@
 > rails d scaffold rooms<p>
 
 * Todos os comandos do RAKE:
-> rake -T <p>
+> <p>rake -T 
  
 ------------------------------------
 
