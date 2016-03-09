@@ -33,6 +33,10 @@
 > rake db:create<p>
 > rake db:migrate<p>
 
+* Caso seja necessário desfazer:
+
+> rails d scaffold rooms<p>
+> 
 ------------------------------------
 
 Vamos usar:
