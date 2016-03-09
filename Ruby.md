@@ -38,7 +38,10 @@
 * Caso seja necessário desfazer:
 
 > rails d scaffold rooms<p>
-> 
+
+* Todos os comandos do RAKE:
+> rake -T <p>
+ 
 ------------------------------------
 
 Vamos usar:
