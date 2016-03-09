@@ -27,6 +27,9 @@
 > Rails.env.production?<p>
 > Rails.env.development?<p>
 
+##Script Geração de Teplate
+
+> rails generate scaffold room title locstion description:text<p>
 
 ------------------------------------
 
