@@ -15,7 +15,33 @@ rake db:migrate
 
 rails g scaffold EdTurma nome ed_curso:references 
 rake db:migrate 
+subistituir no index
+td>
+            <%= link_to edit_ed_curso_path(ed_curso) do %>
+            <span class="glyphicon glyphicon glyphicon-pencil" aria-hidden="true"></span>
+            <% end %>
+          </td>
+          <td>
+            <%= link_to ed_curso, method: :delete, data: { confirm: 'Tem certeza?' }  do %>
+            <span class="glyphicon glyphicon glyphicon glyphicon-trash" aria-hidden="true"></span>
+            <% end %>
+          </td>
 
+Substituir _form
+<%= simple_form_for(@ed_curso) do |f| %>
+
+  <div class="form-inputs">
+    <%= f.input :nome %>
+    <%= f.input :ementa %>
+    <%= f.association :ed_escola, :label_method => lambda { |owner| "#{owner.nome}" }  %>
+  </div>
+
+  <div class="form-actions">
+    <%= f.button :submit, value: "Salvar" %>
+    <%= link_to 'Cancelar', ed_cursos_path, class: "btn btn-default" %>
+  </div>
+
+<% end %>
 # Sites recomendados:
 
 > http://guides.rubyonrails.org/active_support_core_extensions.html<p>
