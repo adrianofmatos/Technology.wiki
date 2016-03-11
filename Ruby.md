@@ -1,3 +1,4 @@
+https://bitbucket.org/
 https://github.com/railsapps/rails-bootstrap
 git clone git://github.com/RailsApps/rails-bootstrap.git
 
