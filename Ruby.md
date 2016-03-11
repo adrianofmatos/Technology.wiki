@@ -1,6 +1,7 @@
 https://github.com/RailsApps/rails_apps_composer
 https://github.com/RailsApps/rails_apps_composer/wiki/tutorial-rails-apps-composer
 gem install rails_apps_composer
+rails_apps_composer new myapp
 
 # Sites recomendados:
 
