@@ -13,6 +13,9 @@ rake db:migrate
 rails g scaffold EdCurso nome ed_escola:references
 rake db:migrate
 
+rails g scaffold EdTurma nome ed_curso:references 
+rake db:migrate 
+
 # Sites recomendados:
 
 > http://guides.rubyonrails.org/active_support_core_extensions.html<p>
