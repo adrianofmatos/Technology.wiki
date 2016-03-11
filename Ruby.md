@@ -2,6 +2,11 @@ https://bitbucket.org/
 https://github.com/railsapps/rails-bootstrap
 git clone git://github.com/RailsApps/rails-bootstrap.git
 rails new admapp -m https://raw.github.com/RailsApps/rails-composer/master/composer.rb
+vai na pasta
+bundle install
+rake db:migrate
+
+rake db:create
 
 # Sites recomendados:
 
