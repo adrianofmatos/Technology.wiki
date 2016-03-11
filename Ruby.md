@@ -8,6 +8,9 @@ rake db:create
 rake db:migrate
 
 rails g scaffold EdEscola nome
+rake db:migrate
+
+rails g scaffold EdCurso nome ed_escola:references
 
 # Sites recomendados:
 
