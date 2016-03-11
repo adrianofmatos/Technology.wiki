@@ -1,3 +1,7 @@
+https://github.com/RailsApps/rails_apps_composer
+https://github.com/RailsApps/rails_apps_composer/wiki/tutorial-rails-apps-composer
+gem install rails_apps_composer
+
 # Sites recomendados:
 
 > http://guides.rubyonrails.org/active_support_core_extensions.html<p>
