@@ -4,9 +4,10 @@ git clone git://github.com/RailsApps/rails-bootstrap.git
 rails new admapp -m https://raw.github.com/RailsApps/rails-composer/master/composer.rb
 vai na pasta
 bundle install
+rake db:create
 rake db:migrate
 
-rake db:create
+rails g scaffold EdEscola nome
 
 # Sites recomendados:
 
