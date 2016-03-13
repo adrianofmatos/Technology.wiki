@@ -1,7 +1,8 @@
-https://bitbucket.org/
-https://github.com/railsapps/rails-bootstrap
-git clone git://github.com/RailsApps/rails-bootstrap.git
-rails new admapp -m https://raw.github.com/RailsApps/rails-composer/master/composer.rb
+https://bitbucket.org/<p>
+https://github.com/railsapps/rails-bootstrap<p>
+git clone git://github.com/RailsApps/rails-bootstrap.git<p>
+rails new admapp -m https://raw.github.com/RailsApps/rails-composer/master/composer.rb<p>
+<p>
 vai na pasta
 bundle install
 rake db:create
