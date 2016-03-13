@@ -72,7 +72,7 @@ Substituir _form
 > Rails.env.production?<p>
 > Rails.env.development?<p>
 
-##Script Geração de Teplate
+##Script Geração de Template
 
 > rails generate scaffold room title location description:text<p>
 > rake db:create<p>
