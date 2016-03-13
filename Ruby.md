@@ -3,20 +3,20 @@ https://github.com/railsapps/rails-bootstrap<p>
 git clone git://github.com/RailsApps/rails-bootstrap.git<p>
 rails new admapp -m https://raw.github.com/RailsApps/rails-composer/master/composer.rb<p>
 <p>
-vai na pasta
-bundle install
-rake db:create
-rake db:migrate
+vai na pasta<p>
+bundle install<p>
+rake db:create<p>
+rake db:migrate<p>
 
-rails g scaffold EdEscola nome
-rake db:migrate
+rails g scaffold EdEscola nome<p>
+rake db:migrate<p>
 
-rails g scaffold EdCurso nome ed_escola:references
-rake db:migrate
+rails g scaffold EdCurso nome ed_escola:references<p>
+rake db:migrate<p>
 
-rails g scaffold EdTurma nome ed_curso:references 
-rake db:migrate 
-subistituir no index
+rails g scaffold EdTurma nome ed_curso:references<p> 
+rake db:migrate <p>
+subistituir no index<p>
 td>
             <%= link_to edit_ed_curso_path(ed_curso) do %>
             <span class="glyphicon glyphicon glyphicon-pencil" aria-hidden="true"></span>
@@ -44,7 +44,7 @@ Substituir _form
 
 <% end %>
 # Sites recomendados:
-
+<p>
 > http://guides.rubyonrails.org/active_support_core_extensions.html<p>
 > http://api.rubyonrails.org/<p>
 > http://guides.rubyonrails.org/<p>
