@@ -94,6 +94,12 @@ Substituir _form
 > rails g  = rails generate <p>
 > rails db = rails dbconsole<p>
 <p>
+
+###Entrando em modo sandbox (rolback ao sair ctrl d ou exit no rails c)
+
+> rails console --sandbox <p>
+<p>
+> User.create email: 'adrianofalcao@gmail.com'
 <p> 
 ------------------------------------
 <p>
