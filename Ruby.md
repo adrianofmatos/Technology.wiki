@@ -1,50 +1,4 @@
-https://bitbucket.org/<p>
-https://github.com/railsapps/rails-bootstrap<p>
-git clone git://github.com/RailsApps/rails-bootstrap.git<p>
-rails new admapp -m https://raw.github.com/RailsApps/rails-composer/master/composer.rb<p>
-<p>
-vai na pasta<p>
-bundle install<p>
-rake db:create<p>
-rake db:migrate<p>
-
-rails g scaffold EdEscola nome<p>
-rake db:migrate<p>
-
-rails g scaffold EdCurso nome ed_escola:references<p>
-rake db:migrate<p>
-
-rails g scaffold EdTurma nome ed_curso:references<p> 
-rake db:migrate <p>
-subistituir no index<p>
-td>
-            <%= link_to edit_ed_curso_path(ed_curso) do %>
-            <span class="glyphicon glyphicon glyphicon-pencil" aria-hidden="true"></span>
-            <% end %>
-          </td>
-          <td>
-            <%= link_to ed_curso, method: :delete, data: { confirm: 'Tem certeza?' }  do %>
-            <span class="glyphicon glyphicon glyphicon glyphicon-trash" aria-hidden="true"></span>
-            <% end %>
-          </td>
-
-Substituir _form
-<%= simple_form_for(@ed_curso) do |f| %>
-
-  <div class="form-inputs">
-    <%= f.input :nome %>
-    <%= f.input :ementa %>
-    <%= f.association :ed_escola, :label_method => lambda { |owner| "#{owner.nome}" }  %>
-  </div>
-
-  <div class="form-actions">
-    <%= f.button :submit, value: "Salvar" %>
-    <%= link_to 'Cancelar', ed_cursos_path, class: "btn btn-default" %>
-  </div>
-
-<% end %>
-# Sites recomendados:
-<p>
+# Sites interessantes
 > http://guides.rubyonrails.org/active_support_core_extensions.html<p>
 > http://api.rubyonrails.org/<p>
 > http://guides.rubyonrails.org/<p>
@@ -101,6 +55,57 @@ Substituir _form
 <p>
 > User.create email: 'adrianofalcao@gmail.com'
 <p> 
+<p>
+subistituir no index<p>
+td>
+            <%= link_to edit_ed_curso_path(ed_curso) do %>
+            <span class="glyphicon glyphicon glyphicon-pencil" aria-hidden="true"></span>
+            <% end %>
+          </td>
+          <td>
+            <%= link_to ed_curso, method: :delete, data: { confirm: 'Tem certeza?' }  do %>
+            <span class="glyphicon glyphicon glyphicon glyphicon-trash" aria-hidden="true"></span>
+            <% end %>
+          </td>
+
+Substituir _form
+<%= simple_form_for(@ed_curso) do |f| %>
+
+  <div class="form-inputs">
+    <%= f.input :nome %>
+    <%= f.input :ementa %>
+    <%= f.association :ed_escola, :label_method => lambda { |owner| "#{owner.nome}" }  %>
+  </div>
+
+  <div class="form-actions">
+    <%= f.button :submit, value: "Salvar" %>
+    <%= link_to 'Cancelar', ed_cursos_path, class: "btn btn-default" %>
+  </div>
+
+<% end %>
+
+------------------------------------
+<p>
+https://bitbucket.org/<p>
+https://github.com/railsapps/rails-bootstrap<p>
+git clone git://github.com/RailsApps/rails-bootstrap.git<p>
+rails new admapp -m https://raw.github.com/RailsApps/rails-composer/master/composer.rb<p>
+<p>
+vai na pasta<p>
+bundle install<p>
+rake db:create<p>
+rake db:migrate<p>
+
+rails g scaffold EdEscola nome<p>
+rake db:migrate<p>
+
+rails g scaffold EdCurso nome ed_escola:references<p>
+rake db:migrate<p>
+
+rails g scaffold EdTurma nome ed_curso:references<p> 
+rake db:migrate <p>
+<p>
+
 ------------------------------------
 <p>
 
