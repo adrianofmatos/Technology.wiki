@@ -86,7 +86,16 @@ Substituir _form
 
 * Todos os comandos do RAKE:
 > <p>rake -T 
- 
+
+* Atalhos para o comando Rails:
+
+> rails c <p> # = rails console
+> rails s <p> # = rails server
+> rails g <p> # = rails generate
+> rails db <p> # = rails dbconsole
+
+
+  
 ------------------------------------
 
 Vamos usar:
