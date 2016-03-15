@@ -54,7 +54,10 @@
 > rails console --sandbox <p>
 <p>
 > User.create email: 'adrianofalcao@gmail.com'
-<p> 
+<p>
+* Criando o modelo de user:
+
+> rails generate model user full_name email password location obs:text
 <p>
 <p>Get code into Bitbucket fast using the command line
 <p>Command line
