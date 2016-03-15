@@ -56,6 +56,20 @@
 > User.create email: 'adrianofalcao@gmail.com'
 <p> 
 <p>
+<p>Get code into Bitbucket fast using the command line
+<p>Command line
+<p>I'm starting from scratch
+<p>Set up your local directory
+
+<p>Set up Git on your machine if you haven't already.
+
+<p>mkdir /path/to/your/projectcd /path/to/your/projectgit initgit remote add origin https://adrianofalcao@bitbucket.org/adrianofalcao/lara-app.git
+
+<p>Create your first file, commit, and push
+
+<p>echo "Adriano Falcão de Matos" >> contributors.txtgit add contributors.txtgit commit -m 'Initial commit with contributors'git push -u origin master
+
+<p>
 subistituir no index<p>
 td>
             <%= link_to edit_ed_curso_path(ed_curso) do %>
