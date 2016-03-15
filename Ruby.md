@@ -63,11 +63,17 @@
 
 <p>Set up Git on your machine if you haven't already.
 
-<p>mkdir /path/to/your/projectcd /path/to/your/projectgit initgit remote add origin https://adrianofalcao@bitbucket.org/adrianofalcao/lara-app.git
+<p>mkdir /path/to/your/project
+<p>cd /path/to/your/project
+<p>git init
+<p>git remote add origin https://adrianofalcao@bitbucket.org/adrianofalcao/lara-app.git
 
 <p>Create your first file, commit, and push
 
-<p>echo "Adriano Falcão de Matos" >> contributors.txtgit add contributors.txtgit commit -m 'Initial commit with contributors'git push -u origin master
+<p>echo "Adriano Falcão de Matos" >> contributors.txt
+<p>git add contributors.txt
+<p>git commit -m 'Initial commit with contributors'
+<p>git push -u origin master
 
 <p>
 subistituir no index<p>
