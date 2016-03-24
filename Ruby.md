@@ -1,4 +1,5 @@
 # Sites interessantes
+> http://pryrepl.org/<p>
 > http://www.jmonteiro.com/aprendaaprogramar/<p>
 > http://apidock.com/ruby<p>
 > http://ruby-doc.org/<p>
@@ -6,6 +7,9 @@
 > http://api.rubyonrails.org/<p>
 > http://guides.rubyonrails.org/<p>
 > https://rubygems.org/gems/rails/versions/4.2.5.1?locale=pt-BR<p>
+<p>
+gem install pry<p>
+gem install pry-require_relative<p>
 
 # Gerar alicerce da aplicação:
 
