@@ -1,4 +1,6 @@
 # Sites interessantes
+> http://apidock.com/ruby<p>
+> http://ruby-doc.org/<p>
 > http://guides.rubyonrails.org/active_support_core_extensions.html<p>
 > http://api.rubyonrails.org/<p>
 > http://guides.rubyonrails.org/<p>
