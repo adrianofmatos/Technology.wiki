@@ -41,6 +41,13 @@
 > procure e descomente: config.scoped_views = true
 > rails generate devise:views users
 
+##Controle de acesso
+* Vamos criar um crontoller para os controles o grupo admin e usuário_normal
+> rails g controller ControlUsers index
+
+###Usando o Active Record Enum
+> http://edgeapi.rubyonrails.org/classes/ActiveRecord/Enum.html
+
 <p>
 gem install pry<p>
 gem install pry-require_relative<p>
