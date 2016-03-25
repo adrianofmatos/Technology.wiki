@@ -9,6 +9,7 @@
 > https://rubygems.org/gems/rails/versions/4.2.5.1?locale=pt-BR<p>
 
 ## Devise
+* https://github.com/plataformatec/devise
 
 * Gemfile
 > gem 'devise'
@@ -24,6 +25,21 @@
 
 * Rode o migrate
 > rake db:migrate
+
+* Ajuste o ambiente para envio dos e-mails
+> config/enviroments:
+> development: config.action_controller.default_url_options = { host: 'localhost', port: 3000 }
+
+* Colocando nos controller que devem ser autenticados
+> before_action :authenticate_user!
+
+* verificar as rotas
+> https://sistemas-adrianofmatos.c9users.io/rails/info/routes
+
+* Customizar as Views
+> vá em: /config/initializers/devise.rb
+> procure e descomente: config.scoped_views = true
+> rails generate devise:views users
 
 <p>
 gem install pry<p>
