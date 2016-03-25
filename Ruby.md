@@ -48,6 +48,9 @@
 ###Usando o Active Record Enum
 > http://edgeapi.rubyonrails.org/classes/ActiveRecord/Enum.html
 
+##Adicionando um Campo (parar o servidor)
+> rails g migration AddRoleToUsers
+
 <p>
 gem install pry<p>
 gem install pry-require_relative<p>
