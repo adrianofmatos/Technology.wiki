@@ -19,6 +19,12 @@
 * Rodar Rails generate
 > rails generete devise:install
 
+* Adicione o device ao Model
+> rails generate devise User
+
+* Rode o migrate
+> rake db:migrate
+
 <p>
 gem install pry<p>
 gem install pry-require_relative<p>
