@@ -56,8 +56,8 @@
 
 * Acrescentar no ApplicationController
 
-> class ApplicationController < ActionController::Base
-> include Pundit
+> class ApplicationController < ActionController::Base<p>
+> include Pundit<p>
 
 <p>
 gem install pry<p>
