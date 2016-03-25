@@ -13,6 +13,17 @@ gem install pry<p>
 gem install pry-require_relative<p>
 pry<p>
 
+# Devise
+
+* Gemfile
+> gem 'devise'
+
+* Bundle
+> bundle install
+
+* Rodar Rails generate
+> rails generete devise:install
+
 # Gerar alicerce da aplicação:
 
 >  rails new colchonet
