@@ -59,6 +59,13 @@
 > class ApplicationController < ActionController::Base<p>
 > include Pundit<p>
 
+* Criando alguns formulários
+> rails g pundit:install
+
+* Criando a política para o model User
+> rails g pundit:policy user
+
+
 <p>
 gem install pry<p>
 gem install pry-require_relative<p>
