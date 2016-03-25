@@ -51,6 +51,14 @@
 ##Adicionando um Campo (parar o servidor)
 > rails g migration AddRoleToUsers
 
+##Pundit
+> gem 'pundit'
+
+* Acrescentar no ApplicationController
+
+> class ApplicationController < ActionController::Base
+> include Pundit
+
 <p>
 gem install pry<p>
 gem install pry-require_relative<p>
