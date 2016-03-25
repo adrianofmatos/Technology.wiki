@@ -8,12 +8,7 @@
 > http://guides.rubyonrails.org/<p>
 > https://rubygems.org/gems/rails/versions/4.2.5.1?locale=pt-BR<p>
 
-<p>
-gem install pry<p>
-gem install pry-require_relative<p>
-pry<p>
-
-# Devise
+## Devise
 
 * Gemfile
 > gem 'devise'
@@ -23,6 +18,12 @@ pry<p>
 
 * Rodar Rails generate
 > rails generete devise:install
+
+<p>
+gem install pry<p>
+gem install pry-require_relative<p>
+pry<p>
+
 
 # Gerar alicerce da aplicação:
 
