@@ -73,6 +73,9 @@
 * Criando junto com o model
 > rails generate model Child name:string father:references 
 
+* Seleção dados pai
+> select("post", "category", Post::CATEGORIES, {include_blank: true})
+
 ###Active Admin
 
 > rails g active_admin:resource Product
