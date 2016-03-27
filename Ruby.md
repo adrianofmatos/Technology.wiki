@@ -77,6 +77,15 @@
 
 > rails g active_admin:resource Product
 
+###dbconsole
+
+> .tables
+
+> PRAGMA table_info(eventos);
+
+> .quit
+
+
 <p>
 gem install pry<p>
 gem install pry-require_relative<p>
