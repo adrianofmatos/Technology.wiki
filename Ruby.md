@@ -73,8 +73,21 @@
 * Criando junto com o model
 > rails generate model Child name:string father:references 
 
-* Seleção dados pai
+* Seleção para dados valorados 
+> http://api.rubyonrails.org/classes/ActionView/Helpers/FormOptionsHelper.html
 > select("post", "category", Post::CATEGORIES, {include_blank: true})
+> select("child", "sex", ['Masculino','Feminino'], {include_blank: true})
+> select("child", "sex", %w(Masculino Feminino)
+> select("child", "sex",
+         options_for_select([["Masculino", "M"], ["Feminino", "F"]], @child.sex), 
+         {include_blank: true})
+> f.select(:sex,
+         options_for_select([["Masculino", "M"], ["Feminino", "F"]], @child.sex), 
+         {include_blank: true})
+
+* Seleção dados pai (Dados que vem do banco)
+
+> f.collection_select(:father_id, Father.all, :id, :name, include_blank: true)
 
 ###Active Admin
 
