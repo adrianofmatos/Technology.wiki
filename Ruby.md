@@ -86,8 +86,10 @@
          {include_blank: true})
 
 * Seleção dados pai (Dados que vem do banco)
-
-> f.collection_select(:father_id, Father.all, :id, :name, include_blank: true)
+> No controller
+> @fathers = Father.all
+> Na view
+> f.collection_select(:father_id, @fathers, :id, :name, include_blank: true)
 
 ###Active Admin
 
