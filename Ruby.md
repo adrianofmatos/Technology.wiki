@@ -73,6 +73,9 @@
 * Criando junto com o model
 > rails generate model Child name:string father:references 
 
+###Active Admin
+
+> rails g active_admin:resource Product
 
 <p>
 gem install pry<p>
