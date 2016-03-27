@@ -67,11 +67,8 @@
 
 ##Criando References
 
-* Model já criado
-> rails generate migration AddAdminUserRefToProducts uadminser:references 
-
 * Criando junto com o model
-> rails generate model Child name:string father:references 
+> rails generate scaffold Product name AdminUser:references 
 
 * Seleção para dados valorados 
 > http://api.rubyonrails.org/classes/ActionView/Helpers/FormOptionsHelper.html
