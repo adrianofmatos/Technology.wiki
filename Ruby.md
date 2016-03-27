@@ -65,6 +65,14 @@
 * Criando a política para o model User
 > rails g pundit:policy user
 
+##Criando References
+
+* Model já criado
+> rails generate migration AddAdminUserRefToProducts uadminser:references 
+
+* Criando junto com o model
+> rails generate model Child name:string father:references 
+
 
 <p>
 gem install pry<p>
