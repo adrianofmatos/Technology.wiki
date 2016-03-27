@@ -68,29 +68,30 @@
 ##Criando References
 
 * Criando junto com o model
-> rails generate scaffold Product name AdminUser:references 
+> rails generate scaffold Product name AdminUser:references <p>
 
 * Seleção para dados valorados 
-> http://api.rubyonrails.org/classes/ActionView/Helpers/FormOptionsHelper.html
-> select("post", "category", Post::CATEGORIES, {include_blank: true})
-> select("child", "sex", ['Masculino','Feminino'], {include_blank: true})
-> select("child", "sex", %w(Masculino Feminino)
+> http://api.rubyonrails.org/classes/ActionView/Helpers/FormOptionsHelper.html<p>
+> select("post", "category", Post::CATEGORIES, {include_blank: true})<p>
+> select("child", "sex", ['Masculino','Feminino'], {include_blank: true})<p>
+> select("child", "sex", %w(Masculino Feminino)<p>
 > select("child", "sex",
          options_for_select([["Masculino", "M"], ["Feminino", "F"]], @child.sex), 
-         {include_blank: true})
+         {include_blank: true})<p>
 > f.select(:sex,
          options_for_select([["Masculino", "M"], ["Feminino", "F"]], @child.sex), 
-         {include_blank: true})
+         {include_blank: true})<p>
 
 * Seleção dados pai (Dados que vem do banco)
-> No controller
-> @fathers = Father.all
-> Na view
-> f.collection_select(:father_id, @fathers, :id, :name, include_blank: true)
+> No controller<p>
+> @fathers = Father.all<p>
+> Na view<p>
+> f.collection_select(:father_id, @fathers, :id, :name, include_blank: true)<p>
 
 ###Active Admin
 
-> rails g active_admin:resource Product
+> rails g active_admin:resource Product<p>
+> rails generate active_admin:resource Address<p>
 
 ###dbconsole
 
