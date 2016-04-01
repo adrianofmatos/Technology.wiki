@@ -8,6 +8,17 @@
 > http://guides.rubyonrails.org/<p>
 > https://rubygems.org/gems/rails/versions/4.2.5.1?locale=pt-BR<p>
 
+###Adicionando uma coluna
+> rails generate migration AddPasswordToUsers
+
+* Após editar em migrate
+> class AddPasswordToUsers < ActiveRecord::Migration<p>
+>   def change<p>
+>     add_column :users, :password, :string<p>
+>   end<p>
+> end<p>
+
+* http://edgeguides.rubyonrails.org/active_record_migrations.html
 ## Devise
 * https://github.com/plataformatec/devise
 
