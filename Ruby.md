@@ -1,3 +1,10 @@
+# Instalações e atualzações
+
+<p>gem install sqlite3
+<p>bundle update
+<p>bundle install
+<p>
+
 # Sites interessantes
 > http://pryrepl.org/<p>
 > http://www.jmonteiro.com/aprendaaprogramar/<p>
