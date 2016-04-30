@@ -1,3 +1,6 @@
+excluindo do git
+find . | grep .git | xargs rm -rf
+
 Command
 
 mkdir /path/to/your/project
