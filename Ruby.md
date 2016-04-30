@@ -1,3 +1,14 @@
+Command
+
+mkdir /path/to/your/project
+cd /path/to/your/project
+git init
+git remote add origin https://adrianofalcao@bitbucket.org/adrianofalcao/saas-project-app.gi
+
+git push -u origin master
+
+
+
 # Instalações e atualzações
 
 <p>gem install sqlite3
